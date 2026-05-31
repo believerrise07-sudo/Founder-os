@@ -1,0 +1,6 @@
+{
+  "name": "FounderOS",
+  "description": "A premium personal execution operating system for entrepreneurs to track deep focus, SaaS & agency progress, habits, Sunday plans, and receive coaching from an AI performance coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
